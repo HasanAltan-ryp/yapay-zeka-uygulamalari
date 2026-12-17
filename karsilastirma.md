@@ -78,3 +78,38 @@ Gemini'nin dinlenme günlerine ve sınav öncesi hafif çalışmaya yer vermesi 
 Her iki aracın da ortak eksikliği, öğrencinin gerçek sınav tarihlerini ve ders programını bilmeden varsayımsal bir plan oluşturmasıdır.
 
 Bu deney sonucunda daha ayrıntılı ve kişiselleştirilmiş bilgiler verilmesinin yapay zekâdan alınan sonuçları geliştirebileceği değerlendirilmiştir.
+---
+
+# 6. Üçüncü Deney: Zorlanılan Derslere Özel Çalışma Programı
+
+## Kullanılan Prompt
+
+Üniversite öğrencisinin zorlandığı derslerde başarılı olabilmesi için özel bir çalışma programı hazırla. Zor konulara daha fazla zaman ayır. Her gün yapılacak çalışmaları, tekrar etkinliklerini ve molaları belirt. Programı anlaşılır bir tablo şeklinde sun.
+
+## ChatGPT Sonucu
+
+ChatGPT, Algoritma ve Programlama, Veritabanı Yönetim Sistemleri ve Yapay Zekâ derslerini örnek alarak haftalık bir çalışma programı oluşturmuştur. Günlük çalışma saatlerini, molaları, soru çözümünü ve tekrar etkinliklerini tablo halinde sunmuştur.
+
+## Gemini Sonucu
+
+Gemini, öğrencinin kendi ders isimlerini yerleştirebileceği esnek bir program hazırlamıştır. Zor derslere daha fazla zaman ayırmış; aktif hatırlama, aralıklı tekrar, Feynman tekniği ve hata defteri gibi öğrenme yöntemlerini kullanmıştır.
+
+## Karşılaştırma Tablosu
+
+| Kriter | ChatGPT | Gemini |
+|---|---|---|
+| Program süresi | Haftalık | Haftalık |
+| Ders isimleri | Somut örnekler | Değiştirilebilir alanlar |
+| Çalışma düzeni | Saat bazlı | Çalışma blokları |
+| Tekrar yöntemi | Günlük ve haftalık | Aktif hatırlama ve aralıklı tekrar |
+| Mola sistemi | Düzenli molalar | 50+10 ve uzun molalar |
+| Ek yöntemler | Soru çözümü ve eksik analizi | Feynman tekniği ve hata defteri |
+| Kişiselleştirme | Ders örneklerine dayalı | Öğrencinin derslerine uyarlanabilir |
+
+## Genel Değerlendirme
+
+ChatGPT'nin çıktısı belirli ders örnekleri üzerinden hazırlandığı için daha somut ve doğrudan uygulanabilir bir program sunmuştur. Gemini ise farklı derslere uyarlanabilecek esnek bir yapı oluşturmuş ve daha fazla öğrenme tekniğine yer vermiştir.
+
+Her iki araç da zor derslere daha fazla zaman ayırma ve düzenli tekrar yapma konusunda başarılı sonuçlar üretmiştir. Ancak öğrencinin gerçek ders programı, sınav tarihleri ve kişisel çalışma alışkanlıkları sorulmadığı için sonuçlar tamamen kişiselleştirilmiş değildir.
+
+Bu deneyde Gemini'nin öğrenme teknikleri açısından, ChatGPT'nin ise saat bazlı planlama açısından öne çıktığı değerlendirilmiştir.
