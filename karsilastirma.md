@@ -113,3 +113,39 @@ ChatGPT'nin çıktısı belirli ders örnekleri üzerinden hazırlandığı içi
 Her iki araç da zor derslere daha fazla zaman ayırma ve düzenli tekrar yapma konusunda başarılı sonuçlar üretmiştir. Ancak öğrencinin gerçek ders programı, sınav tarihleri ve kişisel çalışma alışkanlıkları sorulmadığı için sonuçlar tamamen kişiselleştirilmiş değildir.
 
 Bu deneyde Gemini'nin öğrenme teknikleri açısından, ChatGPT'nin ise saat bazlı planlama açısından öne çıktığı değerlendirilmiştir.
+---
+
+# 7. Dördüncü Deney: Zaman Yönetimi Planı
+
+## Kullanılan Prompt
+
+Üniversite öğrencisinin derslerini, sosyal hayatını ve kişisel sorumluluklarını dengeli bir şekilde yönetebilmesi için etkili bir zaman yönetimi planı hazırla. Günlük ve haftalık yapılacak işleri önem sırasına göre düzenle. Çalışma saatlerini, molaları ve dinlenme zamanlarını göster. Programı anlaşılır bir tablo şeklinde sun.
+
+## ChatGPT Sonucu
+
+ChatGPT, günlük saatlere göre düzenlenmiş bir zaman yönetimi tablosu hazırlamıştır. Dersler, ödevler, tekrar, sosyal hayat, kişisel sorumluluklar ve uyku için ayrı zaman dilimleri belirlemiştir. Ayrıca işleri dört farklı öncelik seviyesine ayırmıştır.
+
+## Gemini Sonucu
+
+Gemini, enerji düzeyine ve önceliklere göre esnek zaman blokları oluşturmuştur. Günlük ve haftalık görevleri üç öncelik seviyesine ayırmış, hafta içi ve hafta sonu için farklı çalışma düzenleri hazırlamıştır. Ayrıca 50+10 çalışma yöntemi ve tampon zaman kuralına yer vermiştir.
+
+## Karşılaştırma Tablosu
+
+| Kriter | ChatGPT | Gemini |
+|---|---|---|
+| Planlama | Günlük ve haftalık | Günlük ve haftalık |
+| Önceliklendirme | 4 seviye | 3 seviye |
+| Program düzeni | Saat bazlı | Zaman blokları |
+| Ders çalışma | Ders ve ödev odaklı | Derin çalışma blokları |
+| Sosyal hayat | Günlük sosyal zaman | Haftalık sosyal zaman |
+| Mola sistemi | 50+10 dakika | 50+10 ve uzun molalar |
+| Esneklik | Daha sabit | Daha esnek |
+| Ek özellik | Günlük üç önemli görev | Tampon zaman ve enerji yönetimi |
+
+## Genel Değerlendirme
+
+ChatGPT'nin çıktısı günlük saatleri ayrıntılı biçimde planlaması açısından başarılıdır. Gemini ise haftalık düzeni ve esnek zaman bloklarını daha kapsamlı ele almıştır.
+
+Her iki araç da akademik çalışmaların yanında sosyal hayatın ve dinlenmenin önemini vurgulamıştır. Ancak ikisi de öğrencinin gerçek ders programını ve kişisel sorumluluklarını bilmeden varsayımsal bir plan oluşturmuştur.
+
+Bu deneyde ChatGPT'nin günlük planlama, Gemini'nin ise esnek haftalık zaman yönetimi açısından öne çıktığı değerlendirilmiştir.
