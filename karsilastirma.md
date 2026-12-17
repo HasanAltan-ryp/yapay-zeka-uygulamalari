@@ -220,3 +220,39 @@ ChatGPT, haftalık görev takibi ve temel teknik derslere odaklanması açısın
 Her iki araç da verilen bölüm bilgisine uygun sonuçlar oluşturmuştur. Ancak gerçek üniversite ders çizelgesi bilinmediği için programlardaki ders saatleri örnek olarak belirlenmiştir.
 
 Bu deneyde Gemini'nin teknik içerik çeşitliliği ve ayrıntı düzeyi, ChatGPT'nin ise görev takip sistemi öne çıkmıştır.
+---
+
+# Geliştirilmiş Prompt 2: 14 Günlük Sınav Hazırlık Programı
+
+## Kullanılan Geliştirilmiş Prompt
+
+Bartın Üniversitesi Robotik ve Yapay Zekâ bölümünde okuyan bir üniversite öğrencisi için 14 günlük ayrıntılı sınav hazırlık programı oluştur. Algoritma ve Programlama, Veritabanı Yönetim Sistemleri, Yapay Zekâya Giriş ve Matematik derslerine öncelik ver. Dersleri zorluk ve önem derecelerine göre sırala. Her gün için saatleri belirtilmiş çalışma hedefleri, konu tekrarları, uygulama etkinlikleri ve soru çözümü belirle. 50 dakika çalışma ve 10 dakika mola sistemini uygula. 7. ve 14. günlerde genel tekrar ve eksik konuları değerlendirme etkinlikleri ekle. Dinlenme ve uyku sürelerini de koru. Programı tablo şeklinde sun.
+
+## ChatGPT Sonucu
+
+ChatGPT dört temel ders için 14 günlük bir çalışma programı hazırlamıştır. Algoritma ve Programlama dersini en zor ders olarak sıralamış, günlük dört ana çalışma bloğu ve isteğe bağlı tekrar önermiştir. 7. ve 14. günlere genel tekrar, deneme ve eksik analizi eklemiştir. Günlük takip çizelgesi de oluşturmuştur.
+
+## Gemini Sonucu
+
+Gemini Matematik dersini ilk sıraya koyarak dört ders için daha yoğun bir program hazırlamıştır. ER diyagramları, normalizasyon, SQL, Big-O, arama algoritmaları, Minimax ve Alpha-Beta gibi teknik konulara yer vermiştir. Programda günlük çalışma hedefleri ve iki genel değerlendirme günü bulunmaktadır.
+
+## Karşılaştırma Tablosu
+
+| Kriter | ChatGPT | Gemini |
+|---|---|---|
+| Ders sıralaması | Algoritma ilk sırada | Matematik ilk sırada |
+| Günlük program | 4 ana blok + hafif tekrar | 5–6 çalışma oturumu |
+| Konu ayrıntısı | Temel ve orta seviye | Daha ileri teknik konular |
+| Algoritma | Döngüler, diziler, fonksiyonlar | Recursion, Big-O, veri yapıları |
+| Veritabanı | SELECT, JOIN, SQL komutları | ER, normalizasyon, ACID, SQL |
+| Yapay zekâ | Temel kavramlar ve makine öğrenmesi | BFS, DFS, A*, Minimax, Alpha-Beta |
+| Tekrar | 7. ve 14. gün | 7. ve 14. gün |
+| Dinlenme | Daha geniş boş zamanlar | Daha yoğun çalışma temposu |
+
+## Genel Değerlendirme
+
+ChatGPT daha sade, uygulanabilir ve başlangıç seviyesine uygun bir program oluşturmuştur. Gemini ise teknik açıdan daha kapsamlı ve ayrıntılı bir program hazırlamıştır.
+
+Gemini'nin çıktısında bazı günlerde çalışma saatleri ile oturum sayıları tam uyumlu değildir. Ayrıca öğrencinin gerçek ders müfredatı bilinmeden ileri seviye konular önerilmiştir. ChatGPT'nin çıktısında da limit gibi öğrencinin henüz işlememiş olabileceği konular bulunmaktadır.
+
+Sonuç olarak ChatGPT uygulanabilirlik, Gemini ise teknik ayrıntı ve konu çeşitliliği açısından öne çıkmıştır. Her iki programın da gerçek sınav kapsamına göre düzenlenmesi gerekmektedir.
