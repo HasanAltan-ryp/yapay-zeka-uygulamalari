@@ -301,3 +301,49 @@ ChatGPT daha kapsamlı ve başlangıç seviyesine yakın bir çalışma program�
 Bu deneyde ChatGPT'nin konu sıralaması ve uygulama örnekleri, Gemini'nin ise çalışma yöntemlerini oturumlara yerleştirmesi ve dinlenme planlaması daha başarılı bulundu.
 
 **Tercih edilen yaklaşım:** ChatGPT'nin konu sıralaması ile Gemini'nin çalışma ve tekrar yöntemleri birleştirilerek daha dengeli bir program oluşturulabilir.
+## Geliştirilmiş Prompt 4: Kişiselleştirilmiş Zaman Yönetimi Planı
+
+### ChatGPT ve Gemini Çıktılarının Karşılaştırılması
+
+| Değerlendirme Kriteri | ChatGPT | Gemini |
+|---|---|---|
+| Önceliklendirme | Dört öncelik seviyesi oluşturdu. | Üç temel öncelik katmanı oluşturdu. |
+| Günlük program | Ayrıntılı saatli günlük program hazırladı. | Haftanın her günü için saatli program hazırladı. |
+| Haftalık program | Dersleri günlere göre dağıttı. | Dersleri ve sosyal etkinlikleri haftalık tabloya yerleştirdi. |
+| Esnek zaman yönetimi | Ertelenen görevler için telafi saatleri belirledi. | Birden fazla esnek telafi bloğu oluşturdu. |
+| Günlük hedefler | Dokuz maddelik kontrol listesi sundu. | Her gün için ölçülebilir akademik hedefler belirledi. |
+| Sosyal hayat | Günlük serbest zaman ve hafta sonu dinlenmesi önerdi. | Spor, arkadaşlarla vakit geçirme ve hafta sonu dinlenmesine yer verdi. |
+
+### Güçlü Yönler
+
+**ChatGPT:**
+- Görevleri önem derecelerine göre sınıflandırdı.
+- Günlük yapılacaklar için kontrol listesi hazırladı.
+- Ertelenen görevlerin nasıl yönetileceğini açıkladı.
+- Haftalık ders çalışma hedeflerini belirtti.
+
+**Gemini:**
+- Daha ayrıntılı bir haftalık saat çizelgesi oluşturdu.
+- Günlük görevleri somut ve ölçülebilir hâle getirdi.
+- Telafi bloklarının nasıl kullanılacağını açıkladı.
+- Boş kalan telafi zamanlarının dinlenmeye ayrılmasını önerdi.
+
+### Eksik Yönler ve Tutarsızlıklar
+
+**ChatGPT:**
+- Günlük programda dört çalışma oturumu bulunurken haftalık tabloda üç oturum gösterildi.
+- Haftalık çalışma hedefleri ile günlük programın toplam süreleri tam olarak örtüşmüyor.
+- Üniversite derslerinin saatleri varsayımsal olarak belirlendi.
+
+**Gemini:**
+- Bazı çalışma, spor ve yemek saatleri arasında zaman çakışmaları bulunuyor.
+- Program oldukça ayrıntılı olduğu için gerçek ders programına göre düzenleme gerektiriyor.
+- Bazı günlerde çalışma yükü yoğun olabilir.
+
+### Genel Değerlendirme ve Sonuç
+
+ChatGPT görev önceliklendirme ve günlük kontrol listesi konusunda başarılı olurken Gemini haftalık zaman çizelgesi ve esnek telafi blokları konusunda daha ayrıntılı bir çıktı sundu.
+
+Bu deneyde ChatGPT'nin görev takip sistemi ile Gemini'nin haftalık planlama ve telafi yaklaşımının birlikte kullanılması daha etkili bir zaman yönetimi modeli oluşturabilir.
+
+**Tercih edilen yaklaşım:** ChatGPT'nin önceliklendirme ve kontrol listesi sistemi ile Gemini'nin ayrıntılı haftalık çizelgesi birleştirilmelidir.
