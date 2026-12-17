@@ -149,3 +149,38 @@ ChatGPT'nin çıktısı günlük saatleri ayrıntılı biçimde planlaması aç�
 Her iki araç da akademik çalışmaların yanında sosyal hayatın ve dinlenmenin önemini vurgulamıştır. Ancak ikisi de öğrencinin gerçek ders programını ve kişisel sorumluluklarını bilmeden varsayımsal bir plan oluşturmuştur.
 
 Bu deneyde ChatGPT'nin günlük planlama, Gemini'nin ise esnek haftalık zaman yönetimi açısından öne çıktığı değerlendirilmiştir.
+---
+
+# 8. Beşinci Deney: Tekrar ve Kalıcı Öğrenme Yöntemleri
+
+## Kullanılan Prompt
+
+Üniversite öğrencisinin öğrendiği bilgileri uzun süre hafızasında tutabilmesi için etkili tekrar ve öğrenme yöntemleri hazırla. Aktif hatırlama, aralıklı tekrar ve soru çözümü gibi teknikleri açıkla. Bu yöntemlerin haftalık olarak nasıl uygulanacağını örnek bir tabloyla göster.
+
+## ChatGPT Sonucu
+
+ChatGPT; aktif hatırlama, aralıklı tekrar, soru çözümü, kısa özet çıkarma ve başkasına anlatarak öğrenme yöntemlerini açıklamıştır. Ayrıca yedi günlük tekrar programı ve 120 dakikalık günlük çalışma örneği sunmuştur.
+
+## Gemini Sonucu
+
+Gemini; aktif hatırlama, aralıklı tekrar, soru çözümü, Feynman tekniği ve karma çalışma yöntemlerini açıklamıştır. Birden fazla ders için haftalık tekrar programı oluşturmuş ve hata defteri kullanımını önermiştir.
+
+## Karşılaştırma Tablosu
+
+| Kriter | ChatGPT | Gemini |
+|---|---|---|
+| Öğrenme teknikleri | 5 yöntem | 5 yöntem |
+| Aktif hatırlama | Var | Var |
+| Aralıklı tekrar | 1, 3, 7, 14. gün | 1, 3, 7, 14, 30. gün |
+| Haftalık program | 7 günlük | 7 günlük |
+| Günlük çalışma | 120 dakika | 1,5–2 saat |
+| Ek yöntemler | Özet çıkarma ve anlatarak öğrenme | Feynman ve karma çalışma |
+| Hata analizi | Var | Hata defteriyle ayrıntılı |
+
+## Genel Değerlendirme
+
+ChatGPT'nin çıktısı temel öğrenme yöntemlerini sade ve anlaşılır biçimde açıklamıştır. Gemini ise Feynman tekniği ve karma çalışma gibi ek yöntemlerle daha kapsamlı bir yaklaşım sunmuştur.
+
+Her iki araç da aktif hatırlama ve aralıklı tekrarın önemini vurgulamıştır. Gemini'nin tekrar takvimini 30. güne kadar genişletmesi ve hata defterini ayrıntılı ele alması olumlu özellikleridir.
+
+Bu deney sonucunda iki aracın da kalıcı öğrenmeyi destekleyen yararlı öneriler sunduğu, ancak Gemini'nin yöntem çeşitliliği açısından biraz daha kapsamlı olduğu değerlendirilmiştir.
