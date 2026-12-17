@@ -184,3 +184,39 @@ ChatGPT'nin çıktısı temel öğrenme yöntemlerini sade ve anlaşılır biçi
 Her iki araç da aktif hatırlama ve aralıklı tekrarın önemini vurgulamıştır. Gemini'nin tekrar takvimini 30. güne kadar genişletmesi ve hata defterini ayrıntılı ele alması olumlu özellikleridir.
 
 Bu deney sonucunda iki aracın da kalıcı öğrenmeyi destekleyen yararlı öneriler sunduğu, ancak Gemini'nin yöntem çeşitliliği açısından biraz daha kapsamlı olduğu değerlendirilmiştir.
+---
+
+# 9. Geliştirilmiş Prompt 1: Bölüme Özel Haftalık Çalışma Programı
+
+## Kullanılan Geliştirilmiş Prompt
+
+Bartın Üniversitesi Robotik ve Yapay Zekâ bölümünde okuyan bir üniversite öğrencisi için kapsamlı ve dengeli bir haftalık ders çalışma programı hazırla. Program pazartesiden pazara kadar devam etsin. Algoritma ve Programlama, Veritabanı Yönetim Sistemleri ve Yapay Zekâ gibi teknik derslere daha fazla çalışma süresi ayır. Her gün için çalışma hedeflerini, konu tekrarlarını, uygulama ve soru çözüm etkinliklerini belirt. 50 dakika çalışma ve 10 dakika mola sistemini kullan. Üniversite dersleri, sosyal hayat, kişisel sorumluluklar ve uyku için de yeterli zaman bırak. Programı saatleri belirtilmiş ayrıntılı bir tablo şeklinde sun.
+
+## ChatGPT Sonucu
+
+ChatGPT, Robotik ve Yapay Zekâ bölümüne uygun haftalık bir program hazırlamıştır. Algoritma ve Programlama, Veritabanı Yönetim Sistemleri ve Yapay Zekâ derslerine ağırlık vermiştir. Python ve SQL uygulamalarına yer vermiş, ayrıca 21 görevden oluşan haftalık takip sistemi oluşturmuştur.
+
+## Gemini Sonucu
+
+Gemini, teknik derslerin yanında matematik, lineer cebir ve istatistik çalışmalarını da programa eklemiştir. Python, SQL, veri ön işleme ve yapay zekâ uygulamalarını ayrıntılı biçimde planlamıştır. Günlük hedefler ve sosyal zaman blokları oluşturmuştur.
+
+## Karşılaştırma Tablosu
+
+| Kriter | ChatGPT | Gemini |
+|---|---|---|
+| Bölüme uygunluk | Yüksek | Yüksek |
+| Teknik dersler | 3 temel ders | 3 temel ders ve matematik |
+| Haftalık çalışma | Süre hedefleri | Süre hedefleri |
+| Günlük program | Ayrıntılı | Daha ayrıntılı |
+| Uygulamalar | Python ve SQL | Python, SQL ve veri ön işleme |
+| Takip sistemi | 21 görevlik liste | Günlük hedefler |
+| Sosyal hayat | Ayrılmış zamanlar | Ayrıntılı zaman blokları |
+| Uyku | 8–8,5 saat | Yaklaşık 8 saat |
+
+## Genel Değerlendirme
+
+ChatGPT, haftalık görev takibi ve temel teknik derslere odaklanması açısından başarılı bir sonuç üretmiştir. Gemini ise dersleri daha ayrıntılı alt konulara ayırmış, matematik ve istatistik çalışmalarını da programa eklemiştir.
+
+Her iki araç da verilen bölüm bilgisine uygun sonuçlar oluşturmuştur. Ancak gerçek üniversite ders çizelgesi bilinmediği için programlardaki ders saatleri örnek olarak belirlenmiştir.
+
+Bu deneyde Gemini'nin teknik içerik çeşitliliği ve ayrıntı düzeyi, ChatGPT'nin ise görev takip sistemi öne çıkmıştır.
