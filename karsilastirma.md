@@ -256,3 +256,48 @@ ChatGPT daha sade, uygulanabilir ve başlangıç seviyesine uygun bir program ol
 Gemini'nin çıktısında bazı günlerde çalışma saatleri ile oturum sayıları tam uyumlu değildir. Ayrıca öğrencinin gerçek ders müfredatı bilinmeden ileri seviye konular önerilmiştir. ChatGPT'nin çıktısında da limit gibi öğrencinin henüz işlememiş olabileceği konular bulunmaktadır.
 
 Sonuç olarak ChatGPT uygulanabilirlik, Gemini ise teknik ayrıntı ve konu çeşitliliği açısından öne çıkmıştır. Her iki programın da gerçek sınav kapsamına göre düzenlenmesi gerekmektedir.
+## Geliştirilmiş Prompt 3: Zorlanılan Derslere Özel Kişiselleştirilmiş Çalışma Programı
+
+### ChatGPT ve Gemini Çıktılarının Karşılaştırılması
+
+| Değerlendirme Kriteri | ChatGPT | Gemini |
+|---|---|---|
+| Kişiselleştirme | Bölüme ve üç temel derse uygun program hazırladı. | Bölüme ve teknik derslere uygun program hazırladı. |
+| Konu anlatımı | Python, SQL ve Yapay Zekâ konularını aşamalara ayırdı. | Konuları daha ayrıntılı ve ileri düzey başlıklara ayırdı. |
+| Haftalık program | Yedi gün için dört çalışma oturumu önerdi. | Daha az oturum içeren, dinlenmeye ağırlık veren program hazırladı. |
+| Öğrenme yöntemleri | Aktif hatırlama, aralıklı tekrar ve soru çözümünü açıkladı. | Bu yöntemlerin 50 dakikalık çalışma bloğunda nasıl uygulanacağını belirtti. |
+| Uygulama örnekleri | Python kodlama, SQL sorguları ve temel yapay zekâ örnekleri verdi. | Daha karmaşık Python problemleri, SQL sorguları ve yapay zekâ algoritmaları önerdi. |
+| Sosyal hayat | Günlük dinlenme ve sosyal zaman ayırdı. | Cuma akşamı ve cumartesi öğleden sonrasını özellikle serbest bıraktı. |
+
+### Güçlü Yönler
+
+**ChatGPT:**
+- Başlangıç seviyesine uygun konu sıralaması oluşturdu.
+- Python ve SQL için somut uygulama örnekleri sundu.
+- Dört haftalık gelişim hedefleri ve haftalık kontrol listesi hazırladı.
+- Öğrenilen konuların nasıl pekiştirileceğini açıkladı.
+
+**Gemini:**
+- Çalışma oturumlarını daha sürdürülebilir bir düzeyde tuttu.
+- Aktif hatırlama ve aralıklı tekrarı doğrudan çalışma bloklarına yerleştirdi.
+- Hata defteri ve sosyal hayatı koruma gibi faydalı öneriler sundu.
+- Konuları ayrıntılı alt başlıklara ayırdı.
+
+### Eksik Yönler ve Tutarsızlıklar
+
+**ChatGPT:**
+- Haftalık 30 saatlik çalışma hedefi belirtmesine rağmen tablodaki 28 oturum toplam 23 saat 20 dakika odaklı çalışma süresine karşılık geliyor.
+- Günlük çalışma yükü bazı öğrenciler için fazla olabilir.
+
+**Gemini:**
+- Big-O, liste üreteçleri, alt sorgular ve geri yayılım gibi ileri konuları öğrencinin mevcut seviyesini doğrulamadan programa ekledi.
+- Haftalık %75 hedefi ile oturum dağılımı tam olarak örtüşmüyor.
+- Bazı teknik konuların öğrenilmesi için ek açıklama ve ön koşul bilgisi gerekebilir.
+
+### Genel Değerlendirme ve Sonuç
+
+ChatGPT daha kapsamlı ve başlangıç seviyesine yakın bir çalışma programı hazırlarken Gemini daha esnek, uygulama odaklı ve dinlenme dengesini gözeten bir program sundu.
+
+Bu deneyde ChatGPT'nin konu sıralaması ve uygulama örnekleri, Gemini'nin ise çalışma yöntemlerini oturumlara yerleştirmesi ve dinlenme planlaması daha başarılı bulundu.
+
+**Tercih edilen yaklaşım:** ChatGPT'nin konu sıralaması ile Gemini'nin çalışma ve tekrar yöntemleri birleştirilerek daha dengeli bir program oluşturulabilir.
