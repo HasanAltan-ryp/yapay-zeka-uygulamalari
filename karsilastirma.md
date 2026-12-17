@@ -347,3 +347,41 @@ ChatGPT görev önceliklendirme ve günlük kontrol listesi konusunda başarıl�
 Bu deneyde ChatGPT'nin görev takip sistemi ile Gemini'nin haftalık planlama ve telafi yaklaşımının birlikte kullanılması daha etkili bir zaman yönetimi modeli oluşturabilir.
 
 **Tercih edilen yaklaşım:** ChatGPT'nin önceliklendirme ve kontrol listesi sistemi ile Gemini'nin ayrıntılı haftalık çizelgesi birleştirilmelidir.
+## Geliştirilmiş Prompt 5: Kişiselleştirilmiş Tekrar ve Öğrenme Programı
+
+**Kullanılan Prompt:** Bartın Üniversitesi Robotik ve Yapay Zekâ bölümünde okuyan bir üniversite öğrencisinin öğrendiği bilgileri uzun süre hafızasında tutabilmesi için kişiselleştirilmiş bir tekrar ve öğrenme programı hazırla. Algoritma ve Programlama, Veritabanı Yönetim Sistemleri ve Yapay Zekâ derslerine öncelik ver. Aktif hatırlama, aralıklı tekrar, soru çözümü ve Feynman tekniğini açıkla. Python kodlama, SQL sorguları ve Yapay Zekâ kavramları için ayrı tekrar etkinlikleri oluştur. Haftalık tekrar takvimi hazırla ve öğrenilen konuların 1, 3, 7, 14 ve 30 gün sonra nasıl tekrar edileceğini göster. Programı tablo ve günlük uygulanabilir hedeflerle sun.
+
+### ChatGPT Çıktısının Değerlendirilmesi
+
+- Aktif hatırlama, aralıklı tekrar, soru çözümü ve Feynman tekniğini anlaşılır şekilde açıkladı.
+- Python, SQL ve Yapay Zekâ dersleri için ayrı tekrar etkinlikleri hazırladı.
+- 1, 3, 7, 14 ve 30 günlük tekrar sistemini örneklerle gösterdi.
+- Haftalık çalışma takvimi, günlük hedefler ve görev takip çizelgesi sundu.
+- Günlük çalışma hedefleri ile haftalık programın toplam süreleri arasındaki ilişkiyi daha açık gösterebilirdi.
+
+### Gemini Çıktısının Değerlendirilmesi
+
+- Dört öğrenme tekniğini ayrıntılı ve örneklerle açıkladı.
+- Python için kodu sıfırdan yazma ve çıktı tahmini; SQL için şema çizimi ve hata analizi gibi uygulamalar önerdi.
+- Yapay Zekâ dersinde kavram haritası ve vaka analizi etkinlikleri sundu.
+- 1, 3, 7, 14 ve 30 günlük tekrarlar için ayrı süreler ve görevler belirledi.
+- Günlük 60–90 dakikalık çalışma akışı ve haftalık takvim oluşturdu.
+- Bazı örnekleri müfredatta henüz işlenmemiş ileri konuları içerebilir.
+
+### İki Yapay Zekâ Aracının Karşılaştırılması
+
+| Değerlendirme ölçütü | ChatGPT | Gemini |
+|---|---|---|
+| Öğrenme tekniklerinin açıklanması | Anlaşılır ve düzenli | Daha ayrıntılı |
+| Python etkinlikleri | Temel kodlama ve uygulama | Kodlama, çıktı tahmini ve hata analizi |
+| SQL etkinlikleri | SELECT, WHERE ve JOIN | Şema çizimi, JOIN ve hata analizi |
+| Yapay Zekâ etkinlikleri | Kavram açıklama ve haritalama | Kavram haritası ve vaka analizi |
+| Aralıklı tekrar sistemi | 1, 3, 7, 14 ve 30 gün | Süreleri belirlenmiş 1, 3, 7, 14 ve 30 gün |
+| Günlük çalışma planı | Yaklaşık 2 saat | Yaklaşık 60–90 dakika |
+| Genel yaklaşım | Düzenli ve kapsamlı | Uygulama ve aktif hatırlama odaklı |
+
+### Genel Sonuç
+
+ChatGPT, öğrenme yöntemlerini açıklama, haftalık görev takibi ve derslere göre tekrar etkinlikleri oluşturma konusunda başarılı bir çıktı sundu. Gemini ise özellikle Python kodlama, SQL sorguları ve Yapay Zekâ konularına yönelik daha çeşitli uygulama örnekleri verdi. Ayrıca tekrar günlerine ayrılan süreleri belirterek daha somut bir sistem oluşturdu.
+
+Her iki aracın çıktısı da faydalıdır. ChatGPT'nin düzenli haftalık takip yaklaşımı ile Gemini'nin uygulama odaklı etkinlikleri birleştirildiğinde daha kapsamlı bir tekrar programı elde edilebilir. Ancak önerilen ileri seviye konuların öğrencinin mevcut ders müfredatına uygunluğu kontrol edilmelidir.
